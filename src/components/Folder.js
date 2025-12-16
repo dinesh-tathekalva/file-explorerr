@@ -56,6 +56,7 @@ function Folder({ handleInsertNode = () => {}, explorer }) {
                 handleInsertNode={handleInsertNode}
                 key={exp.id}
                 explorer={exp}
+                
               />
             );
           })}
